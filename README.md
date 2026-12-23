@@ -41,3 +41,13 @@ How it works
                           when you disable it it deletes it.
 
                           Gilla does this because frida is code injector thing so gilla looks for a file named that, If there is one it shows that error
+
+
+Notes PLS READ!
+
+
+                           the file on your headset is going to be called Gilla root toggle because thats what chat decided to name it, LOL
+
+                           Also if it breaks and you cant join Gills anymore Just Go into That same folder and delete Frida server.
+
+                           Also this does not root your headset nor installs frida, (it just creates an empty file named Frida-server.)
